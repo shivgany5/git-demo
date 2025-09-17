@@ -1,1 +1,2 @@
-Hello Git
+"Hello Git"
+"Second line in demo.txt "
